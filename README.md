@@ -1,1 +1,1 @@
-# Pushy Pushy button with great skeuomorphic styled buttons, which means they emulate real life buttons.
+# Pushy Pushy button with a great skeuomorphic styled button, an emulation fo  real life buttons.
